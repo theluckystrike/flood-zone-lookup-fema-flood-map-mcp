@@ -3,11 +3,12 @@
   "name": "io.github.theluckystrike/flood-zone-lookup-fema-flood-map-mcp",
   "title": "Flood Zone Lookup (FEMA Flood Map) MCP",
   "description": "FEMA flood zone for any US address: zone, base flood elevation, FIRM panel, insurance meaning.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/flood-zone-lookup-fema-flood-map-mcp",
     "source": "github"
   },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/flood-zone-lookup-fema-flood-map-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
